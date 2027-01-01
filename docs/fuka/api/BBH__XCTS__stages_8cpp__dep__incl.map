@@ -1,0 +1,6 @@
+<map id="BBH_XCTS_stages.cpp" name="BBH_XCTS_stages.cpp">
+<area shape="rect" id="node1" title="BBH_XCTS systems of the stages TOTAL_BC and ECC_RED." alt="" coords="5,5,168,32"/>
+<area shape="rect" id="node2" href="$BBH__XCTS_8hpp.html" title="Binary black holes in the XCTS formulation (conformally flat, maximal slicing), both holes excised wi..." alt="" coords="29,80,145,107"/>
+<area shape="rect" id="node3" href="$BBH__XCTS__driver_8hpp.html" title="Drivers of the BBH solver: a single binary through its stages and resolution steps,..." alt="" coords="9,229,164,256"/>
+<area shape="rect" id="node4" href="$BBH__XCTS__setup_8hpp.html" title="New BBH setup: binary parameters and the initial guess superposed from two isolated (boosted) BH_XCTS..." alt="" coords="67,155,221,181"/>
+</map>

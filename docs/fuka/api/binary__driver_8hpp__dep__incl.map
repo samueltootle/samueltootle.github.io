@@ -1,0 +1,6 @@
+<map id="binary_driver.hpp" name="binary_driver.hpp">
+<area shape="rect" id="node1" title="Stage selection and sequence loop shared by the binary drivers." alt="" coords="207,5,326,32"/>
+<area shape="rect" id="node2" href="$BBH__XCTS__driver_8hpp.html" title="Drivers of the BBH solver: a single binary through its stages and resolution steps,..." alt="" coords="5,80,160,107"/>
+<area shape="rect" id="node3" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="184,80,349,107"/>
+<area shape="rect" id="node4" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="373,80,528,107"/>
+</map>

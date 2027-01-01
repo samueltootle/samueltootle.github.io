@@ -1,0 +1,13 @@
+<map id="fuka_main.hpp" name="fuka_main.hpp">
+<area shape="rect" id="node1" title="Error handling of the FUKA codes&#39; main functions: an exception ends the program with a message and EX..." alt="" coords="375,5,481,32"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,87,59,114"/>
+<area shape="rect" id="node3" title=" " alt="" coords="83,87,149,114"/>
+<area shape="rect" id="node4" title=" " alt="" coords="174,87,231,114"/>
+<area shape="rect" id="node5" title=" " alt="" coords="255,87,315,114"/>
+<area shape="rect" id="node6" title=" " alt="" coords="340,87,417,114"/>
+<area shape="rect" id="node7" title=" " alt="" coords="441,87,513,114"/>
+<area shape="rect" id="node8" title=" " alt="" coords="651,169,730,196"/>
+<area shape="rect" id="node9" title=" " alt="" coords="589,87,643,114"/>
+<area shape="rect" id="node10" title=" " alt="" coords="667,87,719,114"/>
+<area shape="rect" id="node11" href="$collective__error_8hpp.html" title="Exception type of an error raised on every MPI rank at once (without MPI headers, for the PythonTools..." alt="" coords="743,80,921,121"/>
+</map>

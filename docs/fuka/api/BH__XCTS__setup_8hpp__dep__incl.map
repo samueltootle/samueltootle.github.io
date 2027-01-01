@@ -1,0 +1,14 @@
+<map id="BH_XCTS_setup.hpp" name="BH_XCTS_setup.hpp">
+<area shape="rect" id="node1" title="Space and initial guess of an isolated black hole." alt="" coords="132,5,279,32"/>
+<area shape="rect" id="node2" href="$BH__XCTS__regrid_8cpp.html" title="BH_XCTS regrid to the next resolution." alt="" coords="21,80,168,107"/>
+<area shape="rect" id="node3" href="$BH__XCTS_8hpp.html" title="Isolated black hole in the XCTS formulation (conformally flat, maximal slicing), excised with apparen..." alt="" coords="76,155,183,181"/>
+<area shape="rect" id="node5" href="$BH__XCTS__driver_8hpp.html" title="Drivers of the isolated BH solver: a single solution with resolution steps, sequences,..." alt="" coords="132,304,279,331"/>
+<area shape="rect" id="node4" href="$Boosted__BH__XCTS_8hpp.html" title="Isolated BH boosted by the orbital rotation of a binary, used as the initial guess of binary initial ..." alt="" coords="5,229,168,256"/>
+<area shape="rect" id="node6" href="$solve__BH__for__binary_8hpp.html" title="Companion BH of a binary initial guess: isolated, boosted solution." alt="" coords="122,379,289,405"/>
+<area shape="rect" id="node7" href="$BBH__XCTS__setup_8cpp.html" title="New BBH setup (BBH_XCTS_setup.hpp)." alt="" coords="36,453,191,480"/>
+<area shape="rect" id="node10" href="$BHNS__XCTS__setup_8cpp.html" title="New BHNS setup (BHNS_XCTS_setup.hpp)." alt="" coords="215,453,380,480"/>
+<area shape="rect" id="node8" href="$BBH__XCTS__setup_8hpp.html" title="New BBH setup: binary parameters and the initial guess superposed from two isolated (boosted) BH_XCTS..." alt="" coords="36,528,191,555"/>
+<area shape="rect" id="node9" href="$BBH__XCTS__driver_8hpp.html" title="Drivers of the BBH solver: a single binary through its stages and resolution steps,..." alt="" coords="36,603,191,629"/>
+<area shape="rect" id="node11" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="215,528,380,555"/>
+<area shape="rect" id="node12" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="215,603,380,629"/>
+</map>

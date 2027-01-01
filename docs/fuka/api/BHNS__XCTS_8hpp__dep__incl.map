@@ -1,0 +1,5 @@
+<map id="BHNS_XCTS.hpp" name="BHNS_XCTS.hpp">
+<area shape="rect" id="node1" title="Black hole &#45; neutron star binaries in the XCTS formulation (conformally flat, maximal slicing),..." alt="" coords="25,5,151,32"/>
+<area shape="rect" id="node2" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="5,155,171,181"/>
+<area shape="rect" id="node3" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="65,80,231,107"/>
+</map>

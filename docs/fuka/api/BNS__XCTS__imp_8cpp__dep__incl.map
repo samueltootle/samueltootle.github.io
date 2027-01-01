@@ -1,0 +1,6 @@
+<map id="BNS_XCTS_imp.cpp" name="BNS_XCTS_imp.cpp">
+<area shape="rect" id="node1" title="BNS_XCTS construction, config updates and the definitions every stage shares." alt="" coords="11,5,155,32"/>
+<area shape="rect" id="node2" href="$BNS__XCTS_8hpp.html" title="Binary neutron stars in the XCTS formulation (conformally flat, maximal slicing), irrotational,..." alt="" coords="25,80,141,107"/>
+<area shape="rect" id="node3" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="5,229,160,256"/>
+<area shape="rect" id="node4" href="$BNS__XCTS__setup_8hpp.html" title="New BNS setup: binary parameters and the initial guess superposed from two isolated (boosted) NS_XCTS..." alt="" coords="63,155,217,181"/>
+</map>

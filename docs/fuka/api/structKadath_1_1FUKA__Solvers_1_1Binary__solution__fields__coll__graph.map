@@ -1,0 +1,16 @@
+<map id="Kadath::FUKA_Solvers::Binary_solution_fields&lt; space_t &gt;" name="Kadath::FUKA_Solvers::Binary_solution_fields&lt; space_t &gt;">
+<area shape="rect" id="node1" title="Solution fields of a binary on a new space, as the regrid and the refinement write them: conformal fa..." alt="" coords="498,887,654,943"/>
+<area shape="rect" id="node2" href="$classKadath_1_1Vector.html" title=" " alt="" coords="523,783,629,809"/>
+<area shape="rect" id="node3" href="$classKadath_1_1Tensor.html" title=" " alt="" coords="493,693,603,720"/>
+<area shape="rect" id="node12" href="$classKadath_1_1Scalar.html" title=" " alt="" coords="392,783,499,809"/>
+<area shape="rect" id="node4" href="$structKadath_1_1MemoryMappable.html" title=" " alt="" coords="248,5,419,32"/>
+<area shape="rect" id="node5" href="$classKadath_1_1Space.html" title=" " alt="" coords="259,515,365,541"/>
+<area shape="rect" id="node6" href="$classKadath_1_1Domain.html" title=" " alt="" coords="229,424,342,451"/>
+<area shape="rect" id="node7" href="$classKadath_1_1Dim__array.html" title=" " alt="" coords="143,132,270,159"/>
+<area shape="rect" id="node8" href="$classKadath_1_1Array.html" title=" " alt="" coords="195,183,354,209"/>
+<area shape="rect" id="node9" href="$classKadath_1_1Val__domain.html" title=" " alt="" coords="323,288,461,315"/>
+<area shape="rect" id="node10" href="$classKadath_1_1Base__spectral.html" title=" " alt="" coords="429,183,581,209"/>
+<area shape="rect" id="node11" href="$classKadath_1_1Array.html" title=" " alt="" coords="526,81,661,108"/>
+<area shape="rect" id="node13" href="$classKadath_1_1Base__tensor.html" title=" " alt="" coords="595,604,738,631"/>
+<area shape="rect" id="node14" href="$classKadath_1_1Param__tensor.html" title=" " alt="" coords="745,235,895,261"/>
+</map>

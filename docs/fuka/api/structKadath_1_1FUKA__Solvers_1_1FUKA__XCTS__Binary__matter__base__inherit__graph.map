@@ -1,0 +1,6 @@
+<map id="Kadath::FUKA_Solvers::FUKA_XCTS_Binary_matter_base&lt; space_t &gt;" name="Kadath::FUKA_Solvers::FUKA_XCTS_Binary_matter_base&lt; space_t &gt;">
+<area shape="rect" id="node1" title="Binary solution with neutron&#45;star matter: logarithmic enthalpy and velocity potential after (P,..." alt="" coords="700,35,893,91"/>
+<area shape="rect" id="node2" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__base.html" title="Binary solution: conformal factor, lapse and shift on a binary space, the resolution sequence,..." alt="" coords="468,35,652,91"/>
+<area shape="rect" id="node3" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Solver__base.html" title=" " alt="" coords="209,5,420,120"/>
+<area shape="rect" id="node4" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__Solver__base.html" title="Interface of every FUKA solver: solution I/O, resolution steps and regrid, and the system of equation..." alt="" coords="5,42,161,83"/>
+</map>

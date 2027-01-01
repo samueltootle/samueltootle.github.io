@@ -1,0 +1,4 @@
+<map id="Kadath::FUKA_Solvers::FUKA_XCTS_Solver_base&lt; space_t, config_t, layout_t, res_params_t &gt;" name="Kadath::FUKA_Solvers::FUKA_XCTS_Solver_base&lt; space_t, config_t, layout_t, res_params_t &gt;">
+<area shape="rect" id="node1" title="State and methods shared by the XCTS solvers: the solver owns its space, resolution sequence,..." alt="" coords="5,95,191,165"/>
+<area shape="rect" id="node2" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__Solver__base.html" title="Interface of every FUKA solver: solution I/O, resolution steps and regrid, and the system of equation..." alt="" coords="20,5,176,47"/>
+</map>

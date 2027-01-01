@@ -1,0 +1,7 @@
+<map id="Kadath::FUKA_Solvers::NS_XCTS_UNIFORM_ROT&lt; eos_t &gt;" name="Kadath::FUKA_Solvers::NS_XCTS_UNIFORM_ROT&lt; eos_t &gt;">
+<area shape="rect" id="node1" title="UNIFORM_ROT stage: uniformly rotating star, mass and spin fixed by the sequence; a star without rotat..." alt="" coords="672,27,864,83"/>
+<area shape="rect" id="node5" href="$structKadath_1_1FUKA__Solvers_1_1Boosted__NS__XCTS.html" title="BIN_BOOST stage: the uniformly rotating star in the frame co&#45;rotating with the binary (orbital freque..." alt="" coords="912,35,1111,76"/>
+<area shape="rect" id="node2" href="$structKadath_1_1FUKA__Solvers_1_1NS__XCTS__base.html" title="Space, solution fields (conformal factor, lapse, shift, log&#45;enthalpy and, for differential rotation,..." alt="" coords="468,35,624,76"/>
+<area shape="rect" id="node3" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Solver__base.html" title=" " alt="" coords="209,5,420,105"/>
+<area shape="rect" id="node4" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__Solver__base.html" title="Interface of every FUKA solver: solution I/O, resolution steps and regrid, and the system of equation..." alt="" coords="5,35,161,76"/>
+</map>

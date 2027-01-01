@@ -1,0 +1,25 @@
+<map id="Kadath::FUKA_Solvers::FUKA_Solver_base" name="Kadath::FUKA_Solvers::FUKA_Solver_base">
+<area shape="rect" id="node1" title="Interface of every FUKA solver: solution I/O, resolution steps and regrid, and the system of equation..." alt="" coords="5,356,161,397"/>
+<area shape="rect" id="node2" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Solver__base.html" title=" " alt="" coords="209,103,443,189"/>
+<area shape="rect" id="node6" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Solver__base.html" title=" " alt="" coords="221,241,431,355"/>
+<area shape="rect" id="node15" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Solver__base.html" title=" " alt="" coords="221,395,431,495"/>
+<area shape="rect" id="node21" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Solver__base.html" title="State and methods shared by the XCTS solvers: the solver owns its space, resolution sequence,..." alt="" coords="233,527,419,597"/>
+<area shape="rect" id="node3" href="$structKadath_1_1FUKA__Solvers_1_1BH__XCTS__base.html" title="Space, solution fields (conformal factor, lapse, shift), I/O, regrid and diagnostics shared by the BH..." alt="" coords="505,71,661,112"/>
+<area shape="rect" id="node4" href="$structKadath_1_1FUKA__Solvers_1_1BH__XCTS.html" title="Stationary BH stages, selected with set_solver_stage() and set_stagename() before solve(): TOTAL (fix..." alt="" coords="751,5,907,47"/>
+<area shape="rect" id="node5" href="$structKadath_1_1FUKA__Solvers_1_1Boosted__BH__XCTS.html" title="BIN_BOOST stage: von Neumann lapse condition with the horizon shift condition in the frame co&#45;rotatin..." alt="" coords="751,71,907,112"/>
+<area shape="rect" id="node7" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__base.html" title="Binary solution: conformal factor, lapse and shift on a binary space, the resolution sequence,..." alt="" coords="491,267,675,323"/>
+<area shape="rect" id="node8" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html" title=" " alt="" coords="725,135,933,191"/>
+<area shape="rect" id="node11" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html" title=" " alt="" coords="730,215,929,271"/>
+<area shape="rect" id="node14" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html" title="Binary solution with neutron&#45;star matter: logarithmic enthalpy and velocity potential after (P,..." alt="" coords="733,295,926,351"/>
+<area shape="rect" id="node9" href="$structKadath_1_1FUKA__Solvers_1_1BNS__XCTS__base.html" title="Space, solution, I/O, diagnostics and the definitions shared by the BNS stages (EOS independent)." alt="" coords="1005,143,1161,184"/>
+<area shape="rect" id="node10" href="$structKadath_1_1FUKA__Solvers_1_1BNS__XCTS.html" title="BNS stages: hydro rescaling (PRE, TOTAL_BC, HEADON, ECC_RED) and hydrostatic equilibrium (TOTAL)." alt="" coords="1234,143,1390,184"/>
+<area shape="rect" id="node12" href="$structKadath_1_1FUKA__Solvers_1_1BHNS__XCTS__base.html" title="Space, solution, I/O, diagnostics and the equations shared by the BHNS stages (EOS independent)...." alt="" coords="1005,223,1161,264"/>
+<area shape="rect" id="node13" href="$structKadath_1_1FUKA__Solvers_1_1BHNS__XCTS.html" title="BHNS stages, dispatched on the stage and FIXED_GOMEGA: hydro rescaling (TOTAL_BC with FIXED_GOMEGA,..." alt="" coords="1231,223,1393,264"/>
+<area shape="rect" id="node16" href="$structKadath_1_1FUKA__Solvers_1_1NS__XCTS__base.html" title="Space, solution fields (conformal factor, lapse, shift, log&#45;enthalpy and, for differential rotation,..." alt="" coords="505,425,661,467"/>
+<area shape="rect" id="node17" href="$structKadath_1_1FUKA__Solvers_1_1NS__XCTS__DIFF__ROT.html" title="DIFF_ROT stage: differentially rotating star (KEH law, A / R_eq and R_pole / R_eq fixed),..." alt="" coords="723,375,936,416"/>
+<area shape="rect" id="node18" href="$structKadath_1_1FUKA__Solvers_1_1NS__XCTS__NOROT.html" title="NOROT_BC stage: static, non&#45;rotating star (TOV in XCTS form), mass fixed by the sequence&#39;s mass param..." alt="" coords="731,440,928,481"/>
+<area shape="rect" id="node19" href="$structKadath_1_1FUKA__Solvers_1_1NS__XCTS__UNIFORM__ROT.html" title="UNIFORM_ROT stage: uniformly rotating star, mass and spin fixed by the sequence; a star without rotat..." alt="" coords="733,505,925,561"/>
+<area shape="rect" id="node20" href="$structKadath_1_1FUKA__Solvers_1_1Boosted__NS__XCTS.html" title="BIN_BOOST stage: the uniformly rotating star in the frame co&#45;rotating with the binary (orbital freque..." alt="" coords="984,512,1183,553"/>
+<area shape="rect" id="node22" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__base.html" title=" " alt="" coords="491,551,675,607"/>
+<area shape="rect" id="node23" href="$structKadath_1_1FUKA__Solvers_1_1BBH__XCTS.html" title="BBH solver: TOTAL_BC (quasi&#45;equilibrium, first at a fixed orbital frequency for a new setup) and ECC_..." alt="" coords="751,584,907,625"/>
+</map>

@@ -1,0 +1,12 @@
+<map id="fuka_py.hpp" name="fuka_py.hpp">
+<area shape="rect" id="node1" title="Common includes of the PythonTools readers: the Python Configurator, the reader systems of equations ..." alt="" coords="569,5,659,32"/>
+<area shape="rect" id="node2" href="$bh__reader_8cpp_source.html" title=" " alt="" coords="5,87,108,114"/>
+<area shape="rect" id="node3" href="$bbh__reader_8cpp_source.html" title=" " alt="" coords="132,87,243,114"/>
+<area shape="rect" id="node4" href="$bns__reader_8cpp_source.html" title=" " alt="" coords="267,87,377,114"/>
+<area shape="rect" id="node5" href="$bhns__reader_8cpp_source.html" title=" " alt="" coords="402,87,519,114"/>
+<area shape="rect" id="node6" href="$ns__diffrot__reader_8cpp_source.html" title=" " alt="" coords="543,87,685,114"/>
+<area shape="rect" id="node7" href="$ns__isotropic__diffrot__reader_8cpp_source.html" title=" " alt="" coords="709,80,839,121"/>
+<area shape="rect" id="node8" href="$ns__isotropic__norot__reader_8cpp_source.html" title=" " alt="" coords="863,80,991,121"/>
+<area shape="rect" id="node9" href="$ns__isotropic__uniformrot__reader_8cpp_source.html" title=" " alt="" coords="1015,80,1173,121"/>
+<area shape="rect" id="node10" href="$ns__reader_8cpp_source.html" title=" " alt="" coords="1197,87,1300,114"/>
+</map>

@@ -1,0 +1,47 @@
+<map id="sequence_utilities.hpp" name="sequence_utilities.hpp">
+<area shape="rect" id="node1" title="Sequence parsing from config trees, printing and file&#45;name parts." alt="" coords="983,5,1134,32"/>
+<area shape="rect" id="node2" href="$FUKA__XCTS__Solver__base_8hpp.html" title="Common state and solve loop of the FUKA XCTS solvers, and the interface of their solution&#45;driven refi..." alt="" coords="1787,251,1989,278"/>
+<area shape="rect" id="node25" href="$ns__isotropic__diff__rot__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic, differentially rotating NS solver." alt="" coords="668,423,807,464"/>
+<area shape="rect" id="node26" href="$ns__isotropic__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic NS solvers (all stages, sequences)." alt="" coords="501,512,656,539"/>
+<area shape="rect" id="node28" href="$ns__isotropic__norot__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic, non&#45;rotating NS solver." alt="" coords="93,423,221,464"/>
+<area shape="rect" id="node29" href="$ns__isotropic__norot__solver__imp_8cpp.html" title="Quasi&#45;isotropic, non&#45;rotating NS solver: I/O, names, diagnostics." alt="" coords="93,155,221,196"/>
+<area shape="rect" id="node31" href="$ns__isotropic__uniform__rot__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic, uniformly rotating NS solver." alt="" coords="195,244,338,285"/>
+<area shape="rect" id="node32" href="$binary__driver_8hpp.html" title="Stage selection and sequence loop shared by the binary drivers." alt="" coords="1617,975,1735,1001"/>
+<area shape="rect" id="node33" href="$bco__sequence_8hpp.html" title="Parameter sequence of a compact object (BH or NS) together with the values that fix its mass and spin..." alt="" coords="1583,80,1713,107"/>
+<area shape="rect" id="node34" href="$ns__sequence_8hpp.html" title="Mass and spin sequences (fixing values) of a neutron star." alt="" coords="543,80,665,107"/>
+<area shape="rect" id="node45" href="$sequence__config_8hpp.html" title="Full solver configs generated from a minimal sequence config, with the output directory prepared (sol..." alt="" coords="1673,341,1815,367"/>
+<area shape="rect" id="node3" href="$BH__XCTS_8hpp.html" title="Isolated black hole in the XCTS formulation (conformally flat, maximal slicing), excised with apparen..." alt="" coords="1840,341,1947,367"/>
+<area shape="rect" id="node13" href="$FUKA__XCTS__Binary__base_8hpp.html" title="State, I/O, regrid and refinement transfer shared by the binary XCTS solvers: the metric part (BBH,..." alt="" coords="2291,825,2493,852"/>
+<area shape="rect" id="node19" href="$NS__XCTS_8hpp.html" title="Isolated neutron stars in the XCTS formulation: non&#45;rotating, uniformly and differentially rotating s..." alt="" coords="1491,341,1597,367"/>
+<area shape="rect" id="node4" href="$Boosted__BH__XCTS_8hpp.html" title="Isolated BH boosted by the orbital rotation of a binary, used as the initial guess of binary initial ..." alt="" coords="1913,430,2076,457"/>
+<area shape="rect" id="node5" href="$BH__XCTS__driver_8hpp.html" title="Drivers of the isolated BH solver: a single solution with resolution steps, sequences,..." alt="" coords="1867,512,2013,539"/>
+<area shape="rect" id="node6" href="$solve__BH__for__binary_8hpp.html" title="Companion BH of a binary initial guess: isolated, boosted solution." alt="" coords="2033,825,2199,852"/>
+<area shape="rect" id="node7" href="$BBH__XCTS__setup_8cpp.html" title="New BBH setup (BBH_XCTS_setup.hpp)." alt="" coords="2223,900,2377,927"/>
+<area shape="rect" id="node10" href="$BHNS__XCTS__setup_8cpp.html" title="New BHNS setup (BHNS_XCTS_setup.hpp)." alt="" coords="2033,900,2199,927"/>
+<area shape="rect" id="node8" href="$BBH__XCTS__setup_8hpp.html" title="New BBH setup: binary parameters and the initial guess superposed from two isolated (boosted) BH_XCTS..." alt="" coords="2197,975,2352,1001"/>
+<area shape="rect" id="node9" href="$BBH__XCTS__driver_8hpp.html" title="Drivers of the BBH solver: a single binary through its stages and resolution steps,..." alt="" coords="2197,1049,2352,1076"/>
+<area shape="rect" id="node11" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="2427,975,2592,1001"/>
+<area shape="rect" id="node12" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="2427,1049,2592,1076"/>
+<area shape="rect" id="node14" href="$BBH__XCTS_8hpp.html" title="Binary black holes in the XCTS formulation (conformally flat, maximal slicing), both holes excised wi..." alt="" coords="2402,900,2518,927"/>
+<area shape="rect" id="node15" href="$BHNS__XCTS_8hpp.html" title="Black hole &#45; neutron star binaries in the XCTS formulation (conformally flat, maximal slicing),..." alt="" coords="2542,900,2669,927"/>
+<area shape="rect" id="node16" href="$BNS__XCTS_8hpp.html" title="Binary neutron stars in the XCTS formulation (conformally flat, maximal slicing), irrotational,..." alt="" coords="1893,900,2009,927"/>
+<area shape="rect" id="node17" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="1759,1049,1913,1076"/>
+<area shape="rect" id="node18" href="$BNS__XCTS__setup_8hpp.html" title="New BNS setup: binary parameters and the initial guess superposed from two isolated (boosted) NS_XCTS..." alt="" coords="1759,975,1913,1001"/>
+<area shape="rect" id="node20" href="$NS__XCTS__driver_8cpp.html" title="NS_XCTS drivers: single solution, sequence, binary boost." alt="" coords="1477,676,1624,703"/>
+<area shape="rect" id="node21" href="$NS__XCTS__driver_8hpp.html" title="Drivers of the isolated NS solver: a single solution with resolution steps, sequences,..." alt="" coords="1477,751,1624,777"/>
+<area shape="rect" id="node24" href="$Boosted__NS__XCTS_8hpp.html" title="Isolated NS boosted by the orbital rotation of a binary (irrotational velocity potential plus spin),..." alt="" coords="1360,594,1523,621"/>
+<area shape="rect" id="node22" href="$solve__NS__for__binary_8hpp.html" title="Companion NS of a binary initial guess: isolated, boosted solution." alt="" coords="1714,825,1881,852"/>
+<area shape="rect" id="node23" href="$BNS__XCTS__setup_8cpp.html" title="New BNS setup (BNS_XCTS_setup.hpp)." alt="" coords="1713,900,1868,927"/>
+<area shape="rect" id="node27" href="$NS__XCTS__setup__from__iso_8hpp.html" title="Initial guess of an isolated NS from a quasi&#45;isotropic solution (NS_isotropic), converted to the XCTS..." alt="" coords="1181,587,1336,628"/>
+<area shape="rect" id="node30" href="$ns__isotropic__norot__solver_8hpp_source.html" title=" " alt="" coords="93,333,221,375"/>
+<area shape="rect" id="node35" href="$ns__isotropic__diff__rot__solver_8hpp_source.html" title=" " alt="" coords="667,333,805,375"/>
+<area shape="rect" id="node36" href="$ns__isotropic__driver__imp_8cpp.html" title="Quasi&#45;isotropic NS solvers: driver implementation." alt="" coords="513,423,644,464"/>
+<area shape="rect" id="node37" href="$ns__isotropic__uniform__rot__solver_8hpp_source.html" title=" " alt="" coords="347,155,490,196"/>
+<area shape="rect" id="node38" href="$fuka__syst__setup_8hpp.html" title="Systems of equations of the readers and solvers: constants, fields and definitions." alt="" coords="864,162,1005,189"/>
+<area shape="rect" id="node39" href="$ns__isotropic__diff__rot__stages_8cpp.html" title="Quasi&#45;isotropic, differentially rotating NS: stage systems." alt="" coords="667,244,805,285"/>
+<area shape="rect" id="node40" href="$ns__isotropic__norot__stages_8cpp.html" title="Quasi&#45;isotropic, non&#45;rotating NS: stage systems." alt="" coords="413,244,541,285"/>
+<area shape="rect" id="node41" href="$NS__XCTS__DIFF__ROT_8cpp.html" title="NS_XCTS DIFF_ROT stage: differentially rotating star (KEH law)." alt="" coords="1191,251,1369,278"/>
+<area shape="rect" id="node42" href="$NS__XCTS__NOROT_8cpp.html" title="NS_XCTS NOROT_BC stage: static star." alt="" coords="1393,251,1554,278"/>
+<area shape="rect" id="node43" href="$NS__XCTS__UNIFORM__ROT_8cpp.html" title="NS_XCTS UNIFORM_ROT stage: uniformly rotating star." alt="" coords="829,251,1040,278"/>
+<area shape="rect" id="node44" href="$fuka__syst_8hpp.html" title="Systems of equations of the readers and solvers: all parts." alt="" coords="1065,251,1167,278"/>
+</map>

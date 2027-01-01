@@ -1,0 +1,28 @@
+var classKadath_1_1FUKA__Solvers_1_1ns__sequence =
+[
+    [ "ns_sequence", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#ac15efaaa19dafff290c1c41704abc580", null ],
+    [ "ns_sequence", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#aedfaa18d1d5fa1f651782794c8926918", null ],
+    [ "ns_sequence", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a3a6eaafcdb30b743f390f1e340fc07bb", null ],
+    [ "ns_sequence", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a890f10c502922f64c7a1b6acfadbeb71", null ],
+    [ "ns_sequence", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#aa90f350c69183db13d5109b76412ca37", null ],
+    [ "get_mass_fixing_idx", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a97987b62b87368be4788cc3364f4c26d", null ],
+    [ "get_sequence_idx", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a9432cf59940977bd705160c8f05b5285", null ],
+    [ "get_spin_fixing_idx", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a7043117a235661488b15048e26356184", null ],
+    [ "is_mass_set", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a4b573065af6b4829ffd144ee24ccafc6", null ],
+    [ "is_spin_set", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#ae58d8b62e69e9878020c356fb74a634c", null ],
+    [ "mass_idx", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a46119b15389afaa9e34e997071b13a8d", null ],
+    [ "mass_str", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#ad7667554a808d049cabfb8c4f1538ceb", null ],
+    [ "mass_val", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#af8dd77ba282018ff98dd7425a4da81cb", null ],
+    [ "set_mass_idx", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a4e7c880ba08a29d46a6caea2e7f891e0", null ],
+    [ "set_mass_val", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a0c121a9e599f9aa8c3fbd3cd44cd793e", null ],
+    [ "set_spin_idx", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#abfe72f6f58803695e4fe48f269862a66", null ],
+    [ "set_spin_val", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a4e6c38f8710c80157aa2e80b8114f1e4", null ],
+    [ "spin_idx", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#aeee7af1e548d55d1558733f99c8813ac", null ],
+    [ "spin_str", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a84f62bccbc6c17eb76006028263f87f8", null ],
+    [ "spin_val", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#aed8fb153ffbd864c5980e5de824f7f6c", null ],
+    [ "operator<<", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a7988b0980161a37fbe761785a51b05de", null ],
+    [ "mass_fixing_idx", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a3261405100dc23591945a6183b848f11", null ],
+    [ "mass_fixing_val", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a51097549ed7488ddcabe9fbbff6b28e0", null ],
+    [ "spin_fixing_idx", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#a07dbddc326999de04b7228454530807a", null ],
+    [ "spin_fixing_val", "classKadath_1_1FUKA__Solvers_1_1ns__sequence.html#aba5f5ba4555e26c9e1525acda423a30e", null ]
+];

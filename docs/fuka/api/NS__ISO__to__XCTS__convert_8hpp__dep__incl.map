@@ -1,0 +1,13 @@
+<map id="NS_ISO_to_XCTS_convert.hpp" name="NS_ISO_to_XCTS_convert.hpp">
+<area shape="rect" id="node1" title="Conversion of a quasi&#45;isotropic NS solution to an XCTS initial guess." alt="" coords="77,5,283,32"/>
+<area shape="rect" id="node2" href="$NS__XCTS__setup__from__iso_8hpp.html" title="Initial guess of an isolated NS from a quasi&#45;isotropic solution (NS_isotropic), converted to the XCTS..." alt="" coords="103,80,257,121"/>
+<area shape="rect" id="node3" href="$NS__XCTS__driver_8cpp.html" title="NS_XCTS drivers: single solution, sequence, binary boost." alt="" coords="52,169,199,196"/>
+<area shape="rect" id="node4" href="$NS__XCTS__driver_8hpp.html" title="Drivers of the isolated NS solver: a single solution with resolution steps, sequences,..." alt="" coords="107,244,253,271"/>
+<area shape="rect" id="node5" href="$solve__NS__for__binary_8hpp.html" title="Companion NS of a binary initial guess: isolated, boosted solution." alt="" coords="97,319,263,345"/>
+<area shape="rect" id="node6" href="$BHNS__XCTS__setup_8cpp.html" title="New BHNS setup (BHNS_XCTS_setup.hpp)." alt="" coords="5,393,171,420"/>
+<area shape="rect" id="node9" href="$BNS__XCTS__setup_8cpp.html" title="New BNS setup (BNS_XCTS_setup.hpp)." alt="" coords="195,393,349,420"/>
+<area shape="rect" id="node7" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="5,468,171,495"/>
+<area shape="rect" id="node8" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="5,543,171,569"/>
+<area shape="rect" id="node10" href="$BNS__XCTS__setup_8hpp.html" title="New BNS setup: binary parameters and the initial guess superposed from two isolated (boosted) NS_XCTS..." alt="" coords="195,468,349,495"/>
+<area shape="rect" id="node11" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="195,543,349,569"/>
+</map>

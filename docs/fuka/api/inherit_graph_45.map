@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" title=" " alt="" coords="5,46,128,73"/>
+<area shape="rect" id="node2" href="$classKadath_1_1FUKA__Solvers_1_1Collective__error.html" title="An error raised on every MPI rank at the same point (e.g. a config check all ranks make,..." alt="" coords="176,5,332,47"/>
+<area shape="rect" id="node3" href="$structKadath_1_1linear__solvers_1_1Insufficient__memory.html" title=" " alt="" coords="179,71,329,112"/>
+</map>

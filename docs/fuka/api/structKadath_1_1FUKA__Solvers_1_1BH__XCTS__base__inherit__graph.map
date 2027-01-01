@@ -1,0 +1,7 @@
+<map id="Kadath::FUKA_Solvers::BH_XCTS_base" name="Kadath::FUKA_Solvers::BH_XCTS_base">
+<area shape="rect" id="node1" title="Space, solution fields (conformal factor, lapse, shift), I/O, regrid and diagnostics shared by the BH..." alt="" coords="491,39,647,80"/>
+<area shape="rect" id="node4" href="$structKadath_1_1FUKA__Solvers_1_1BH__XCTS.html" title="Stationary BH stages, selected with set_solver_stage() and set_stagename() before solve(): TOTAL (fix..." alt="" coords="695,5,851,47"/>
+<area shape="rect" id="node5" href="$structKadath_1_1FUKA__Solvers_1_1Boosted__BH__XCTS.html" title="BIN_BOOST stage: von Neumann lapse condition with the horizon shift condition in the frame co&#45;rotatin..." alt="" coords="695,71,851,112"/>
+<area shape="rect" id="node2" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Solver__base.html" title=" " alt="" coords="209,17,443,102"/>
+<area shape="rect" id="node3" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__Solver__base.html" title="Interface of every FUKA solver: solution I/O, resolution steps and regrid, and the system of equation..." alt="" coords="5,39,161,80"/>
+</map>

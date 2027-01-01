@@ -1,0 +1,5 @@
+<map id="Kadath::FUKA_Solvers::NS_XCTS_base" name="Kadath::FUKA_Solvers::NS_XCTS_base">
+<area shape="rect" id="node1" title="Space, solution fields (conformal factor, lapse, shift, log&#45;enthalpy and, for differential rotation,..." alt="" coords="468,35,624,76"/>
+<area shape="rect" id="node2" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Solver__base.html" title=" " alt="" coords="209,5,420,105"/>
+<area shape="rect" id="node3" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__Solver__base.html" title="Interface of every FUKA solver: solution I/O, resolution steps and regrid, and the system of equation..." alt="" coords="5,35,161,76"/>
+</map>

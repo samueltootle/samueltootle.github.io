@@ -1,0 +1,6 @@
+<map id="BNS_XCTS_refinement.cpp" name="BNS_XCTS_refinement.cpp">
+<area shape="rect" id="node1" title="BNS_XCTS hooks of the solution&#45;driven refinement (the others are shared by the binaries in FUKA_XCTS_..." alt="" coords="5,5,188,32"/>
+<area shape="rect" id="node2" href="$BNS__XCTS_8hpp.html" title="Binary neutron stars in the XCTS formulation (conformally flat, maximal slicing), irrotational,..." alt="" coords="39,80,155,107"/>
+<area shape="rect" id="node3" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="19,229,174,256"/>
+<area shape="rect" id="node4" href="$BNS__XCTS__setup_8hpp.html" title="New BNS setup: binary parameters and the initial guess superposed from two isolated (boosted) NS_XCTS..." alt="" coords="77,155,231,181"/>
+</map>

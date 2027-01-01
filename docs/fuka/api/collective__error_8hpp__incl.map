@@ -1,0 +1,4 @@
+<map id="collective_error.hpp" name="collective_error.hpp">
+<area shape="rect" id="node1" title="Exception type of an error raised on every MPI rank at once (without MPI headers, for the PythonTools..." alt="" coords="5,5,140,32"/>
+<area shape="rect" id="node2" title=" " alt="" coords="33,80,112,107"/>
+</map>

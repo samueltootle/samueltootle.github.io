@@ -1,0 +1,35 @@
+var spectral__refinement_8hpp =
+[
+    [ "Refine_group", "structKadath_1_1FUKA__Solvers_1_1refinement_1_1Refine__group.html", "structKadath_1_1FUKA__Solvers_1_1refinement_1_1Refine__group" ],
+    [ "Refine_settings", "structKadath_1_1FUKA__Solvers_1_1refinement_1_1Refine__settings.html", "structKadath_1_1FUKA__Solvers_1_1refinement_1_1Refine__settings" ],
+    [ "Domain_spectra", "spectral__refinement_8hpp.html#aca1f4b65b24ee0824e6d98c1d24809cf", null ],
+    [ "Direction", "spectral__refinement_8hpp.html#ad8408cdac94c1f62dcd0ea2fe6811aaf", [
+      [ "R_DIR", "spectral__refinement_8hpp.html#ad8408cdac94c1f62dcd0ea2fe6811aafa5458b1188d73a698a0836647c3fd50e6", null ],
+      [ "THETA_DIR", "spectral__refinement_8hpp.html#ad8408cdac94c1f62dcd0ea2fe6811aafa9739de4ed31df9c1c4229d000b1b97da", null ],
+      [ "PHI_DIR", "spectral__refinement_8hpp.html#ad8408cdac94c1f62dcd0ea2fe6811aafa818a80f0b5a762a6197b570c7c429f0f", null ]
+    ] ],
+    [ "accumulate_spectra", "spectral__refinement_8hpp.html#a26ee21497ce9185db382dbc4a8777525", null ],
+    [ "algebraic_exponent", "spectral__refinement_8hpp.html#a5942658a8287239dfbd8ebd3177a605f", null ],
+    [ "decay_ratio", "spectral__refinement_8hpp.html#a791ca2b8646ec69115e1c8f79b32525b", null ],
+    [ "domain_decay_ratio", "spectral__refinement_8hpp.html#ae4666d3deb4391a5b305951294a3e111", null ],
+    [ "field_scales", "spectral__refinement_8hpp.html#a239f5f0723a233980c604feaee8982e8", null ],
+    [ "group_tail", "spectral__refinement_8hpp.html#ab593dbc0f1003aa322e40ba88cfcd07c", null ],
+    [ "ladder_candidates", "spectral__refinement_8hpp.html#a7dad8b2c71d057bc5c26631ae960de03", null ],
+    [ "per_m_amplitude", "spectral__refinement_8hpp.html#a6911fa5a58d6dcca6d90e248b28693fd", null ],
+    [ "print_refinement", "spectral__refinement_8hpp.html#a9ca8cfcbda7d2d42b963ee791a53ba8e", null ],
+    [ "refine_group_orders", "spectral__refinement_8hpp.html#a3573f03619eca71f1c0f7722ad12ceb4", null ],
+    [ "resolution_ladder", "spectral__refinement_8hpp.html#a863d7764ce433e779453bf10baf71345", null ],
+    [ "spectral_tail", "spectral__refinement_8hpp.html#acff1b6f3a8b5ab67edeaf959de01a3ca", null ],
+    [ "spectrum_envelope", "spectral__refinement_8hpp.html#aefad1711bc9dd0d855b647f479afb4f4", null ],
+    [ "default_angular_cap", "spectral__refinement_8hpp.html#a91a0180939e43fdaf410e176b0148d9b", null ],
+    [ "default_cap", "spectral__refinement_8hpp.html#af1c27d2f794f9a2ef02789a2ce258935", null ],
+    [ "default_min_gain", "spectral__refinement_8hpp.html#a2cee7f5a3d1ae83289440a4137acc456", null ],
+    [ "default_min_split_ratio", "spectral__refinement_8hpp.html#ae79b8ef60e2fcf826c86554ea702641b", null ],
+    [ "default_shell_cap", "spectral__refinement_8hpp.html#a7260147b3f68a388f6e26a7b12fc9b9d", null ],
+    [ "default_tolerance", "spectral__refinement_8hpp.html#a9f0da61de926d0ee32f8fc6f237335a5", null ],
+    [ "outer_shell_ratio", "spectral__refinement_8hpp.html#aff706a7a7f43f991d508c41c789fce62", null ],
+    [ "smallest_order", "spectral__refinement_8hpp.html#aeb6c6fe4b481a4b8c1a8d500cdfbfed7", null ],
+    [ "spectrum_min", "spectral__refinement_8hpp.html#a3d98ea0aed19cd78667ef28393b1cb14", null ],
+    [ "spectrum_roundoff", "spectral__refinement_8hpp.html#abc722b6b463b10d12be40ece9eb02d60", null ],
+    [ "theta_skip_top", "spectral__refinement_8hpp.html#a4cb14805fc148a71f52da04d18149f3f", null ]
+];

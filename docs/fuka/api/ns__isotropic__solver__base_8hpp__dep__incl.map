@@ -1,0 +1,23 @@
+<map id="ns_isotropic_solver_base.hpp" name="ns_isotropic_solver_base.hpp">
+<area shape="rect" id="node1" title="Base of the quasi&#45;isotropic NS solvers: checkpoints, iteration limit, solution reuse." alt="" coords="184,5,319,47"/>
+<area shape="rect" id="node2" href="$ns__isotropic__diff__rot__solver_8hpp_source.html" title=" " alt="" coords="25,184,163,225"/>
+<area shape="rect" id="node15" href="$ns__isotropic__diff__rot__solver__imp_8cpp.html" title="Quasi&#45;isotropic, differentially rotating NS solver: I/O, names, diagnostics." alt="" coords="25,95,163,136"/>
+<area shape="rect" id="node16" href="$ns__isotropic__norot__solver_8hpp_source.html" title=" " alt="" coords="226,184,354,225"/>
+<area shape="rect" id="node18" href="$ns__isotropic__norot__solver__imp_8cpp.html" title="Quasi&#45;isotropic, non&#45;rotating NS solver: I/O, names, diagnostics." alt="" coords="238,95,366,136"/>
+<area shape="rect" id="node19" href="$ns__isotropic__uniform__rot__solver__imp_8cpp.html" title="Quasi&#45;isotropic, uniformly rotating NS solver: I/O, names, diagnostics." alt="" coords="391,95,533,136"/>
+<area shape="rect" id="node20" href="$ns__isotropic__uniform__rot__solver_8hpp_source.html" title=" " alt="" coords="391,184,533,225"/>
+<area shape="rect" id="node3" href="$ns__isotropic__diff__rot__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic, differentially rotating NS solver." alt="" coords="38,273,177,315"/>
+<area shape="rect" id="node4" href="$ns__isotropic__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic NS solvers (all stages, sequences)." alt="" coords="213,363,367,389"/>
+<area shape="rect" id="node5" href="$NS__XCTS__setup__from__iso_8hpp.html" title="Initial guess of an isolated NS from a quasi&#45;isotropic solution (NS_isotropic), converted to the XCTS..." alt="" coords="213,437,367,479"/>
+<area shape="rect" id="node6" href="$NS__XCTS__driver_8cpp.html" title="NS_XCTS drivers: single solution, sequence, binary boost." alt="" coords="162,527,309,553"/>
+<area shape="rect" id="node7" href="$NS__XCTS__driver_8hpp.html" title="Drivers of the isolated NS solver: a single solution with resolution steps, sequences,..." alt="" coords="217,601,363,628"/>
+<area shape="rect" id="node8" href="$solve__NS__for__binary_8hpp.html" title="Companion NS of a binary initial guess: isolated, boosted solution." alt="" coords="207,676,373,703"/>
+<area shape="rect" id="node9" href="$BHNS__XCTS__setup_8cpp.html" title="New BHNS setup (BHNS_XCTS_setup.hpp)." alt="" coords="115,751,281,777"/>
+<area shape="rect" id="node12" href="$BNS__XCTS__setup_8cpp.html" title="New BNS setup (BNS_XCTS_setup.hpp)." alt="" coords="305,751,459,777"/>
+<area shape="rect" id="node10" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="115,825,281,852"/>
+<area shape="rect" id="node11" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="115,900,281,927"/>
+<area shape="rect" id="node13" href="$BNS__XCTS__setup_8hpp.html" title="New BNS setup: binary parameters and the initial guess superposed from two isolated (boosted) NS_XCTS..." alt="" coords="305,825,459,852"/>
+<area shape="rect" id="node14" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="305,900,459,927"/>
+<area shape="rect" id="node17" href="$ns__isotropic__norot__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic, non&#45;rotating NS solver." alt="" coords="226,273,354,315"/>
+<area shape="rect" id="node21" href="$ns__isotropic__uniform__rot__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic, uniformly rotating NS solver." alt="" coords="385,273,528,315"/>
+</map>

@@ -1,0 +1,26 @@
+<map id="fuka_syst_setup.hpp" name="fuka_syst_setup.hpp">
+<area shape="rect" id="node1" title="Systems of equations of the readers and solvers: constants, fields and definitions." alt="" coords="435,5,576,32"/>
+<area shape="rect" id="node2" href="$ns__isotropic__diff__rot__stages_8cpp.html" title="Quasi&#45;isotropic, differentially rotating NS: stage systems." alt="" coords="5,80,144,121"/>
+<area shape="rect" id="node16" href="$ns__isotropic__norot__stages_8cpp.html" title="Quasi&#45;isotropic, non&#45;rotating NS: stage systems." alt="" coords="168,80,296,121"/>
+<area shape="rect" id="node19" href="$NS__XCTS__DIFF__ROT_8cpp.html" title="NS_XCTS DIFF_ROT stage: differentially rotating star (KEH law)." alt="" coords="321,87,498,114"/>
+<area shape="rect" id="node22" href="$NS__XCTS__NOROT_8cpp.html" title="NS_XCTS NOROT_BC stage: static star." alt="" coords="522,87,683,114"/>
+<area shape="rect" id="node23" href="$NS__XCTS__UNIFORM__ROT_8cpp.html" title="NS_XCTS UNIFORM_ROT stage: uniformly rotating star." alt="" coords="707,87,917,114"/>
+<area shape="rect" id="node24" href="$fuka__syst_8hpp.html" title="Systems of equations of the readers and solvers: all parts." alt="" coords="942,87,1045,114"/>
+<area shape="rect" id="node3" href="$ns__isotropic__diff__rot__solver_8hpp_source.html" title=" " alt="" coords="5,169,144,211"/>
+<area shape="rect" id="node4" href="$ns__isotropic__diff__rot__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic, differentially rotating NS solver." alt="" coords="5,259,144,300"/>
+<area shape="rect" id="node5" href="$ns__isotropic__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic NS solvers (all stages, sequences)." alt="" coords="155,348,309,375"/>
+<area shape="rect" id="node6" href="$NS__XCTS__setup__from__iso_8hpp.html" title="Initial guess of an isolated NS from a quasi&#45;isotropic solution (NS_isotropic), converted to the XCTS..." alt="" coords="229,423,384,464"/>
+<area shape="rect" id="node7" href="$NS__XCTS__driver_8cpp.html" title="NS_XCTS drivers: single solution, sequence, binary boost." alt="" coords="344,512,491,539"/>
+<area shape="rect" id="node8" href="$NS__XCTS__driver_8hpp.html" title="Drivers of the isolated NS solver: a single solution with resolution steps, sequences,..." alt="" coords="399,587,545,613"/>
+<area shape="rect" id="node9" href="$solve__NS__for__binary_8hpp.html" title="Companion NS of a binary initial guess: isolated, boosted solution." alt="" coords="389,661,555,688"/>
+<area shape="rect" id="node10" href="$BHNS__XCTS__setup_8cpp.html" title="New BHNS setup (BHNS_XCTS_setup.hpp)." alt="" coords="297,736,463,763"/>
+<area shape="rect" id="node13" href="$BNS__XCTS__setup_8cpp.html" title="New BNS setup (BNS_XCTS_setup.hpp)." alt="" coords="487,736,641,763"/>
+<area shape="rect" id="node11" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="297,811,463,837"/>
+<area shape="rect" id="node12" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="297,885,463,912"/>
+<area shape="rect" id="node14" href="$BNS__XCTS__setup_8hpp.html" title="New BNS setup: binary parameters and the initial guess superposed from two isolated (boosted) NS_XCTS..." alt="" coords="487,811,641,837"/>
+<area shape="rect" id="node15" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="487,885,641,912"/>
+<area shape="rect" id="node17" href="$ns__isotropic__norot__solver_8hpp_source.html" title=" " alt="" coords="168,169,296,211"/>
+<area shape="rect" id="node18" href="$ns__isotropic__norot__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic, non&#45;rotating NS solver." alt="" coords="168,259,296,300"/>
+<area shape="rect" id="node20" href="$NS__XCTS_8hpp.html" title="Isolated neutron stars in the XCTS formulation: non&#45;rotating, uniformly and differentially rotating s..." alt="" coords="512,177,619,203"/>
+<area shape="rect" id="node21" href="$Boosted__NS__XCTS_8hpp.html" title="Isolated NS boosted by the orbital rotation of a binary (irrotational velocity potential plus spin),..." alt="" coords="565,348,728,375"/>
+</map>

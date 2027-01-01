@@ -1,0 +1,21 @@
+<map id="sequence_config.hpp" name="sequence_config.hpp">
+<area shape="rect" id="node1" title="Full solver configs generated from a minimal sequence config, with the output directory prepared (sol..." alt="" coords="235,5,378,32"/>
+<area shape="rect" id="node2" href="$BH__XCTS__driver_8hpp.html" title="Drivers of the isolated BH solver: a single solution with resolution steps, sequences,..." alt="" coords="152,87,299,114"/>
+<area shape="rect" id="node10" href="$ns__isotropic__driver__imp_8cpp.html" title="Quasi&#45;isotropic NS solvers: driver implementation." alt="" coords="323,80,453,121"/>
+<area shape="rect" id="node13" href="$NS__XCTS__driver_8cpp.html" title="NS_XCTS drivers: single solution, sequence, binary boost." alt="" coords="419,333,565,360"/>
+<area shape="rect" id="node19" href="$binary__driver_8hpp.html" title="Stage selection and sequence loop shared by the binary drivers." alt="" coords="183,632,302,659"/>
+<area shape="rect" id="node3" href="$solve__BH__for__binary_8hpp.html" title="Companion BH of a binary initial guess: isolated, boosted solution." alt="" coords="147,483,314,509"/>
+<area shape="rect" id="node4" href="$BBH__XCTS__setup_8cpp.html" title="New BBH setup (BBH_XCTS_setup.hpp)." alt="" coords="147,557,301,584"/>
+<area shape="rect" id="node7" href="$BHNS__XCTS__setup_8cpp.html" title="New BHNS setup (BHNS_XCTS_setup.hpp)." alt="" coords="325,557,491,584"/>
+<area shape="rect" id="node5" href="$BBH__XCTS__setup_8hpp.html" title="New BBH setup: binary parameters and the initial guess superposed from two isolated (boosted) BH_XCTS..." alt="" coords="5,632,160,659"/>
+<area shape="rect" id="node6" href="$BBH__XCTS__driver_8hpp.html" title="Drivers of the BBH solver: a single binary through its stages and resolution steps,..." alt="" coords="76,707,231,733"/>
+<area shape="rect" id="node8" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="325,632,491,659"/>
+<area shape="rect" id="node9" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="289,707,455,733"/>
+<area shape="rect" id="node11" href="$ns__isotropic__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic NS solvers (all stages, sequences)." alt="" coords="304,169,459,196"/>
+<area shape="rect" id="node12" href="$NS__XCTS__setup__from__iso_8hpp.html" title="Initial guess of an isolated NS from a quasi&#45;isotropic solution (NS_isotropic), converted to the XCTS..." alt="" coords="304,244,459,285"/>
+<area shape="rect" id="node14" href="$NS__XCTS__driver_8hpp.html" title="Drivers of the isolated NS solver: a single solution with resolution steps, sequences,..." alt="" coords="384,408,531,435"/>
+<area shape="rect" id="node15" href="$solve__NS__for__binary_8hpp.html" title="Companion NS of a binary initial guess: isolated, boosted solution." alt="" coords="374,483,541,509"/>
+<area shape="rect" id="node16" href="$BNS__XCTS__setup_8cpp.html" title="New BNS setup (BNS_XCTS_setup.hpp)." alt="" coords="515,557,669,584"/>
+<area shape="rect" id="node17" href="$BNS__XCTS__setup_8hpp.html" title="New BNS setup: binary parameters and the initial guess superposed from two isolated (boosted) NS_XCTS..." alt="" coords="515,632,669,659"/>
+<area shape="rect" id="node18" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="496,707,651,733"/>
+</map>

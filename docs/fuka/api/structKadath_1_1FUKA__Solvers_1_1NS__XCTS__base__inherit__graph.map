@@ -1,0 +1,9 @@
+<map id="Kadath::FUKA_Solvers::NS_XCTS_base" name="Kadath::FUKA_Solvers::NS_XCTS_base">
+<area shape="rect" id="node1" title="Space, solution fields (conformal factor, lapse, shift, log&#45;enthalpy and, for differential rotation,..." alt="" coords="468,71,624,112"/>
+<area shape="rect" id="node4" href="$structKadath_1_1FUKA__Solvers_1_1NS__XCTS__DIFF__ROT.html" title="DIFF_ROT stage: differentially rotating star (KEH law, A / R_eq and R_pole / R_eq fixed),..." alt="" coords="672,5,885,47"/>
+<area shape="rect" id="node5" href="$structKadath_1_1FUKA__Solvers_1_1NS__XCTS__NOROT.html" title="NOROT_BC stage: static, non&#45;rotating star (TOV in XCTS form), mass fixed by the sequence&#39;s mass param..." alt="" coords="680,71,877,112"/>
+<area shape="rect" id="node6" href="$structKadath_1_1FUKA__Solvers_1_1NS__XCTS__UNIFORM__ROT.html" title="UNIFORM_ROT stage: uniformly rotating star, mass and spin fixed by the sequence; a star without rotat..." alt="" coords="683,135,875,191"/>
+<area shape="rect" id="node2" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Solver__base.html" title=" " alt="" coords="209,41,420,141"/>
+<area shape="rect" id="node3" href="$structKadath_1_1FUKA__Solvers_1_1FUKA__Solver__base.html" title="Interface of every FUKA solver: solution I/O, resolution steps and regrid, and the system of equation..." alt="" coords="5,71,161,112"/>
+<area shape="rect" id="node7" href="$structKadath_1_1FUKA__Solvers_1_1Boosted__NS__XCTS.html" title="BIN_BOOST stage: the uniformly rotating star in the frame co&#45;rotating with the binary (orbital freque..." alt="" coords="933,143,1132,184"/>
+</map>

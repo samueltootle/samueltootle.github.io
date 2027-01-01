@@ -1,0 +1,28 @@
+var structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base =
+[
+    [ "bin_res_seq_t", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a397216c1ff39b9a1b458558cd28f0950", null ],
+    [ "binary_base_t", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a3b050856462ce892c2bb31e7af9c317c", null ],
+    [ "fields_t", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a69280669ae577e11202a59700af1d23f", null ],
+    [ "add_baryonic_mass_equations", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a37694b4c1696337e3429b40d124b45e0", null ],
+    [ "add_field_eqdefs", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a758f6f6b800d465561ba4c6bd9f02cfa", null ],
+    [ "add_rescaled_enthalpy", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a26737f29b4d2c01ca966ed22801fe58b", null ],
+    [ "add_star_globals", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a9469e69d11f94d8ba77b48758d855912", null ],
+    [ "add_star_surface_equations", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a255a31c8fc340ba1f2db56bc5e13ea5d", null ],
+    [ "constraint_eos_function", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a1a4c6e165d201816a18f3d50db131534", null ],
+    [ "constraint_matter", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#ab7c7a9a512a0f41d2fa4cbba3fb2204a", null ],
+    [ "load_matter_fields", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#aefaf63b8b6407ea180cdf70f89dde4e8", null ],
+    [ "post_newton_step", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#ad42ded7455112e5147eeea86aa9c781b", null ],
+    [ "print_star_diagnostics", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a6cfe142f65c0061945f42831bdbe15db", null ],
+    [ "ptr_data_member", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a3c8be0977a2cc53a053ad9387424287e", null ],
+    [ "ptr_data_member", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#aa9483d760fb200f80ee151d2cbcc4053", null ],
+    [ "ptr_data_member", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a9717ff99217d5af654f203b57c9aa537", null ],
+    [ "refinement_fields", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a04972e86e12ec490492f6a98562f8888", null ],
+    [ "refinement_scale_groups", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a11bab54fe37530df1594df70310ff739", null ],
+    [ "reset_all_ptrs", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a326ef6bfcc0b7f6bc753dc41c50eb6b6", null ],
+    [ "reset_support_containers", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a18517154abe94756be38cd112c95e7c6", null ],
+    [ "save_solution_to_file", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a1922e9c57a45a0e5a6be287f98fc8600", null ],
+    [ "star_diagnostics", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#aecf5e740f7d1a24de11402d94e28ab9b", null ],
+    [ "update_central_quantities", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a9f227439805c5a257567ef6fb74315d7", null ],
+    [ "eos_param", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a5572021cd0eee28e7a243553b1b39d41", null ],
+    [ "H_scale", "structKadath_1_1FUKA__Solvers_1_1FUKA__XCTS__Binary__matter__base.html#a28d886a5eceddc51469bce4a9e9133d2", null ]
+];

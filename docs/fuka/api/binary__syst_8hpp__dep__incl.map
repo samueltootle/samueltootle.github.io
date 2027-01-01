@@ -1,0 +1,13 @@
+<map id="binary_syst.hpp" name="binary_syst.hpp">
+<area shape="rect" id="node1" title="System&#45;of&#45;equations building blocks shared by the binary solvers (BBH, BNS, BHNS): coordinate fields,..." alt="" coords="291,5,402,32"/>
+<area shape="rect" id="node2" href="$BBH__XCTS_8hpp.html" title="Binary black holes in the XCTS formulation (conformally flat, maximal slicing), both holes excised wi..." alt="" coords="71,155,187,181"/>
+<area shape="rect" id="node5" href="$BHNS__XCTS_8hpp.html" title="Black hole &#45; neutron star binaries in the XCTS formulation (conformally flat, maximal slicing),..." alt="" coords="237,155,363,181"/>
+<area shape="rect" id="node8" href="$BNS__XCTS_8hpp.html" title="Binary neutron stars in the XCTS formulation (conformally flat, maximal slicing), irrotational,..." alt="" coords="423,155,539,181"/>
+<area shape="rect" id="node11" href="$FUKA__XCTS__Binary__base_8hpp.html" title="State, I/O, regrid and refinement transfer shared by the binary XCTS solvers: the metric part (BBH,..." alt="" coords="176,80,379,107"/>
+<area shape="rect" id="node3" href="$BBH__XCTS__driver_8hpp.html" title="Drivers of the BBH solver: a single binary through its stages and resolution steps,..." alt="" coords="5,304,160,331"/>
+<area shape="rect" id="node4" href="$BBH__XCTS__setup_8hpp.html" title="New BBH setup: binary parameters and the initial guess superposed from two isolated (boosted) BH_XCTS..." alt="" coords="51,229,205,256"/>
+<area shape="rect" id="node6" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="235,304,400,331"/>
+<area shape="rect" id="node7" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="280,229,445,256"/>
+<area shape="rect" id="node9" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="449,304,604,331"/>
+<area shape="rect" id="node10" href="$BNS__XCTS__setup_8hpp.html" title="New BNS setup: binary parameters and the initial guess superposed from two isolated (boosted) NS_XCTS..." alt="" coords="520,229,675,256"/>
+</map>

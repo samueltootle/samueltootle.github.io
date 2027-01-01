@@ -1,0 +1,12 @@
+<map id="BH_XCTS.hpp" name="BH_XCTS.hpp">
+<area shape="rect" id="node1" title="Isolated black hole in the XCTS formulation (conformally flat, maximal slicing), excised with apparen..." alt="" coords="121,5,228,32"/>
+<area shape="rect" id="node2" href="$Boosted__BH__XCTS_8hpp.html" title="Isolated BH boosted by the orbital rotation of a binary, used as the initial guess of binary initial ..." alt="" coords="35,80,197,107"/>
+<area shape="rect" id="node3" href="$BH__XCTS__driver_8hpp.html" title="Drivers of the isolated BH solver: a single solution with resolution steps, sequences,..." alt="" coords="101,155,248,181"/>
+<area shape="rect" id="node4" href="$solve__BH__for__binary_8hpp.html" title="Companion BH of a binary initial guess: isolated, boosted solution." alt="" coords="91,229,258,256"/>
+<area shape="rect" id="node5" href="$BBH__XCTS__setup_8cpp.html" title="New BBH setup (BBH_XCTS_setup.hpp)." alt="" coords="5,304,160,331"/>
+<area shape="rect" id="node8" href="$BHNS__XCTS__setup_8cpp.html" title="New BHNS setup (BHNS_XCTS_setup.hpp)." alt="" coords="184,304,349,331"/>
+<area shape="rect" id="node6" href="$BBH__XCTS__setup_8hpp.html" title="New BBH setup: binary parameters and the initial guess superposed from two isolated (boosted) BH_XCTS..." alt="" coords="5,379,160,405"/>
+<area shape="rect" id="node7" href="$BBH__XCTS__driver_8hpp.html" title="Drivers of the BBH solver: a single binary through its stages and resolution steps,..." alt="" coords="5,453,160,480"/>
+<area shape="rect" id="node9" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="184,379,349,405"/>
+<area shape="rect" id="node10" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="184,453,349,480"/>
+</map>

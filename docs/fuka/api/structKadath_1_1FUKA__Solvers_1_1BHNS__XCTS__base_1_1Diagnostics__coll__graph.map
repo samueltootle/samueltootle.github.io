@@ -1,0 +1,6 @@
+<map id="Kadath::FUKA_Solvers::BHNS_XCTS_base::Diagnostics" name="Kadath::FUKA_Solvers::BHNS_XCTS_base::Diagnostics">
+<area shape="rect" id="node1" title=" " alt="" coords="287,71,504,112"/>
+<area shape="rect" id="node2" href="$structKadath_1_1FUKA__Solvers_1_1Hole__diagnostics.html" title="Quantities of a black hole on its horizon." alt="" coords="11,5,167,47"/>
+<area shape="rect" id="node3" href="$structKadath_1_1FUKA__Solvers_1_1Star__diagnostics.html" title="Quantities of a neutron star." alt="" coords="11,71,167,112"/>
+<area shape="rect" id="node4" href="$structKadath_1_1FUKA__Solvers_1_1Asymptotic__diagnostics.html" title="Asymptotic quantities of a binary system." alt="" coords="5,136,172,177"/>
+</map>

@@ -1,0 +1,14 @@
+<map id="ns_isotropic_uniform_rot_driver.hpp" name="ns_isotropic_uniform_rot_driver.hpp">
+<area shape="rect" id="node1" title="Drivers of the quasi&#45;isotropic, uniformly rotating NS solver." alt="" coords="109,5,251,47"/>
+<area shape="rect" id="node2" href="$ns__isotropic__driver_8hpp.html" title="Drivers of the quasi&#45;isotropic NS solvers (all stages, sequences)." alt="" coords="103,95,257,121"/>
+<area shape="rect" id="node3" href="$NS__XCTS__setup__from__iso_8hpp.html" title="Initial guess of an isolated NS from a quasi&#45;isotropic solution (NS_isotropic), converted to the XCTS..." alt="" coords="103,169,257,211"/>
+<area shape="rect" id="node4" href="$NS__XCTS__driver_8cpp.html" title="NS_XCTS drivers: single solution, sequence, binary boost." alt="" coords="52,259,199,285"/>
+<area shape="rect" id="node5" href="$NS__XCTS__driver_8hpp.html" title="Drivers of the isolated NS solver: a single solution with resolution steps, sequences,..." alt="" coords="107,333,253,360"/>
+<area shape="rect" id="node6" href="$solve__NS__for__binary_8hpp.html" title="Companion NS of a binary initial guess: isolated, boosted solution." alt="" coords="97,408,263,435"/>
+<area shape="rect" id="node7" href="$BHNS__XCTS__setup_8cpp.html" title="New BHNS setup (BHNS_XCTS_setup.hpp)." alt="" coords="5,483,171,509"/>
+<area shape="rect" id="node10" href="$BNS__XCTS__setup_8cpp.html" title="New BNS setup (BNS_XCTS_setup.hpp)." alt="" coords="195,483,349,509"/>
+<area shape="rect" id="node8" href="$BHNS__XCTS__setup_8hpp.html" title="New BHNS setup: binary parameters and the initial guess superposed from an isolated (boosted) neutron..." alt="" coords="5,557,171,584"/>
+<area shape="rect" id="node9" href="$BHNS__XCTS__driver_8hpp.html" title="Drivers of the BHNS solver: a single binary through its stages and resolution steps,..." alt="" coords="5,632,171,659"/>
+<area shape="rect" id="node11" href="$BNS__XCTS__setup_8hpp.html" title="New BNS setup: binary parameters and the initial guess superposed from two isolated (boosted) NS_XCTS..." alt="" coords="195,557,349,584"/>
+<area shape="rect" id="node12" href="$BNS__XCTS__driver_8hpp.html" title="Drivers of the BNS solver: a single binary through its stages and resolution steps,..." alt="" coords="195,632,349,659"/>
+</map>

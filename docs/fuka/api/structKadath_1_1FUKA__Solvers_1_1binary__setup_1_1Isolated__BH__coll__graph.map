@@ -1,0 +1,6 @@
+<map id="Kadath::FUKA_Solvers::binary_setup::Isolated_BH" name="Kadath::FUKA_Solvers::binary_setup::Isolated_BH">
+<area shape="rect" id="node1" title="Isolated (boosted) black hole: reads the BH_XCTS solution and sets its radii in its config." alt="" coords="447,85,625,127"/>
+<area shape="rect" id="node2" href="$classKadath_1_1FUKA__Config_1_1kadath__config__boost.html" title=" " alt="" coords="203,5,361,76"/>
+<area shape="rect" id="node3" href="$classKadath_1_1FUKA__Config_1_1configurator__base.html" title=" " alt="" coords="5,20,153,61"/>
+<area shape="rect" id="node4" href="$structKadath_1_1FUKA__Solvers_1_1binary__setup_1_1Isolated__solution.html" title=" " alt="" coords="204,101,360,157"/>
+</map>

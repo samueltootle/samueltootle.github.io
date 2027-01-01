@@ -1,0 +1,4 @@
+<map id="Kadath::FUKA_Solvers::refinement::Binary_refinement" name="Kadath::FUKA_Solvers::refinement::Binary_refinement">
+<area shape="rect" id="node1" title="Outcome of a binary refinement: the record of each chain (domain indices within the chain),..." alt="" coords="12,109,168,165"/>
+<area shape="rect" id="node2" href="$structKadath_1_1FUKA__Solvers_1_1refinement_1_1Refine__group.html" title="A group of consecutive domains sharing their orders, with its tails and orders before and after refin..." alt="" coords="5,5,175,47"/>
+</map>
